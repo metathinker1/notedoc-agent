@@ -1,0 +1,17 @@
+---
+name: create-work-journal-note
+description: Standard workflow for creating a Work Journal note to be added in the NoteDoc repository. Use when asked to create a meeting note
+---
+
+## Workflow Instructions
+1. Prompt the user for note date and time, providing the as default the closest 15 minute time (00, 15, 30, 45), either before or after current system time.
+  - The input date and time format is: YYYY-MM-DD HH:MM
+2. Check if there is an image in the system clipboard.  If found, capture this as the Slack channel name, to be used in a metatext block
+3. Prompt user for a URL, to be used in a metatext block
+4. Prompt user if the metatext block is a Text Link or a Data Link
+5. Start the Work Journal note following schema in notes-schema with the date time
+6. A metatext block following schema in notes-schema, with a multi-line format
+6.1. if a image was provided then derive the channel name and create the metatext block with Link title: "Slack:< the-slack-channel-name >", followed by a meta tag: "URL=< the URL provided >"
+6.2. if no image was provided, the create the metatext block with Link title: "URL: < the URL provided >".  Do not add a meta tag
+
+

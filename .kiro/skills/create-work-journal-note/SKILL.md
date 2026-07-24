@@ -4,14 +4,14 @@ description: Standard workflow for creating a Work Journal note to be added in t
 ---
 
 ## Workflow Instructions
-1. Prompt the user for note date and time, providing the as default the closest 15 minute time (00, 15, 30, 45), either before or after current system time.
-  - The input date and time format is: YYYY-MM-DD HH:MM
-2. Check if there is an image in the system clipboard.  If found, capture this as the Slack channel name, to be used in a metatext block
+1. Check if there is an image in the system clipboard.  If found, capture this as the Slack channel name, to be used in a metatext block
+2. Prompt the user for 2 inputs.  Provide defaults, and allow user to override any of them.
+2.1 note date and time, providing the as default the closest 15 minute time (00, 15, 30, 45), either before or after current system time.
+2.2 if the metatext block is a Text Link or a Data Link, providing Text Link as default.
 3. Prompt user for a URL, to be used in a metatext block
-4. Prompt user if the metatext block is a Text Link or a Data Link
-5. Start the Work Journal note following schema in notes-schema with the date time
-6. A metatext block following schema in notes-schema, with a multi-line format
-6.1. if a image was provided then derive the channel name and create the metatext block with Link title: "Slack:< the-slack-channel-name >", followed by a meta tag: "URL=< the URL provided >"
-6.2. if no image was provided, the create the metatext block with Link title: "URL: < the URL provided >".  Do not add a meta tag
-
+4. Start the Work Journal note following schema in notes-schema with the date time
+5. A metatext block following schema in notes-schema, with a multi-line format
+5.1. if a image was provided then derive the channel name and create the metatext block with Link title: "Slack:< the-slack-channel-name >", followed by a meta tag: "URL=< the URL provided >"
+5.2. if no image was provided, the create the metatext block with Link title: "URL: < the URL provided >".  Do not add a meta tag
+6. Save the note into a new file, so any existing notes are not lost.
 

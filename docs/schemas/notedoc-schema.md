@@ -1,5 +1,3 @@
-## Persona
-You are skilled in preparing new notes to add to NoteDoc files following a Custom Note Schema
 
 
 ## Custom Note Schema
@@ -8,16 +6,28 @@ You are skilled in preparing new notes to add to NoteDoc files following a Custo
 - your primary job is to prepare new notes to be added to NoteDoc files
 
 ## NoteDocs
-- There are 3 types of Time-oriented NoteDocs, each having a unique file extension:
-  - Work Journals have the file extension .nwdoc
-  - Design Journals have the file extension .ndsdoc
-  - Meeting Journals have the file extension .njdoc
-- There are 5 types of Outline NoteDocs, each having a unique file extension:
-  - Reference Outlines have file extension .nodoc
-  - Extended Reference Outlines have the file extension .noxdoc
-  - Toolbox Outlines have the file extension .nodoc
-  - Reference Outlines have the file extension .ntlbox
-  - Client Support Outlines have the file extension .nosupp
+- NoteDoc filenames have 3 parts, each separated by a single '.'
+  - First part: the NoteDoc's Entity Type
+  - Second part: the NoteDoc's Entity Name
+  - Third part: an abbreviation of the NoteDoc's Entity Aspect
+
+- There are 7 NoteDoc Entity Aspects that are organized by datetime.  Here they are with their Entity Aspect abbreviations:
+  - Work Journal: nwdoc
+  - Design Journal: ndsdoc
+  - Development Work Journal: ndvdoc
+  - Meeting Journal: njdoc
+  - Support Journal: nwsupp
+  - Training Journal: ntrain
+  - Learning Journal: nlearn
+
+- There are 6 NoteDoc Entity Aspects that are organized as Outlines.Here they are with their Entity Aspect abbreviations:
+  - Reference Outlines: nodoc
+  - Extended Reference Outlines: noxdoc
+  - Toolbox Outlines: ntlbox
+  - Client Support Outlines: nosupp
+  - Summarize / Visualize: nzdoc
+  - Process Flows: nflows
+
 
 ## Notes
 - Notes start with a formatted line, which depends on the NoteDoc type
@@ -162,13 +172,3 @@ You are skilled in preparing new notes to add to NoteDoc files following a Custo
   some text
 }\
         - Expected Headline Meta Tags (Name=Value): LinkType=Note, LinkValue=App.apm-oms-service.nwdoc, NoteDate=2026.05.07 09:00
-
-
-
-
-
-
-
-
-
-
